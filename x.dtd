@@ -1,0 +1,3 @@
+<!ENTITY % file SYSTEM 'file:///etc/hostname'>
+<!ENTITY % d "<!ATTLIST language code CDATA '%file;'>">
+%d;
